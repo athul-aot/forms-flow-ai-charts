@@ -1,5 +1,5 @@
-{{- if .Values.init-job.enabled }}
-{{- $j := .Values.init-job }}
+{{- if (index .Values "init-job").enabled }}
+{{- $j := (index .Values "init-job") }}
 {{- $store := include "common.names.fullname" . }}
 {{- $image := $j.image | default .Values.image }}
 # forms-flow-objectstore-init-job: creates the bucket, its clean-up rules and the

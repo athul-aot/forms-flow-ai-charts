@@ -1,5 +1,5 @@
-{{- if .Values.init-job.enabled }}
-{{- $j := .Values.init-job }}
+{{- if (index .Values "init-job").enabled }}
+{{- $j := (index .Values "init-job") }}
 {{- $queue := include "common.names.fullname" . }}
 # forms-flow-queue-init-job: creates or updates the queue's streams and the
 # worker's consumers, then stops. A Helm hook: it runs again after every

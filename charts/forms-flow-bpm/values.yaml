@@ -576,7 +576,10 @@ camunda:
   database:
     name: forms-flow-bpm
     port: 5432
-  historyLevel: error
+  ## none, activity, audit, full or auto
+  historyLevel: audit
+  ## Spring actuator endpoints exposed (the image default)
+  BPM_Management_Endpoints_WEB_Explosure: "health,info,loggers"
   securityOrigin: '*'
   logLevel: INFO
   HeaderSize: '32000'

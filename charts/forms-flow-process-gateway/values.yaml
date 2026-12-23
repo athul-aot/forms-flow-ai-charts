@@ -58,7 +58,6 @@ configuration:
   logFileMaxBytes: "10485760"
   logFileBackupCount: "30"
   logFileRotationWhen: "midnight"
-  fastapiEnv: "production"
   projectName: "forms-flow-process-gateway"
   
 

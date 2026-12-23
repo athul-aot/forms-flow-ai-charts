@@ -364,10 +364,10 @@ spec:
             configMapKeyRef:
               key: OFFLINE_REPLAY_REDIS_URL
               name: "{{ .Values.formsflow.configmap }}"
-        - name: MANAGEMENT_ENDPOINTS_WEB_EXPOSURE
+        - name: MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE
           valueFrom:
             configMapKeyRef:
-              key: MANAGEMENT_ENDPOINTS_WEB_EXPOSURE
+              key: MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE
               name: "{{ .Chart.Name }}"
           {{- if .Values.extraEnvVars }}
           {{- include "common.tplvalues.render" (dict "value" .Values.extraEnvVars "context" $) | nindent 8 }}

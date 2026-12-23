@@ -10,7 +10,7 @@ metadata:
   {{- end }}
 data:
   SERVER_MAX_HTTP_REQUEST_HEADER_SIZE: "{{ .Values.camunda.HeaderSize }}"
-  APP_SECURITY_ORIGIN: "{{ .Values.camunda.securityOrigin }"
+  APP_SECURITY_ORIGIN: "{{ .Values.camunda.securityOrigin }}"
   CAMUNDA_ANALYTICS_DATABASE_SERVICE_NAME: "{{ .Values.camunda.analytics.database }}"
   CAMUNDA_APP_ROOT_LOG_FLAG: "{{ .Values.camunda.logLevel }}"
   CAMUNDA_AUTHORIZATION_FLAG: "{{ .Values.camunda.auth.enabled }}"
